@@ -1,0 +1,4 @@
+interface:
+  display_name: "Cancer Statistics Research"
+  short_description: "Official cancer statistics comparison workflow"
+  default_prompt: "Use $cancer-statistics-research to collect official cancer statistics and compare national, provincial, and city-level cancer burden."
